@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PalCa 86 CS | Commercial Cleaning Services in Calgary, AB</title>
+<meta name="description" content="Calgary's ghostly friendly cleaners: quiet, efficient and spotless. Commercial cleaning for offices, aircraft hangars, medical, manufacturing, schools and churches.">
+<link rel="icon" href="images/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#304352;
+  --slate-d:#1F2D38;
+  --slate-dd:#16212A;
+  --gold:#DA9204;
+  --yellow:#F7DB49;
+  --mist:#EEF1F2;
+  --paper:#F7F5F0;
+  --ink:#1B262E;
+  --muted:#5D6B76;
+  --line:rgba(48,67,82,.14);
+  --head:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.04;letter-spacing:-.02em;font-weight:800}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.tag{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.tag::before{content:"";width:22px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:.95rem;padding:.95rem 1.5rem;border-radius:999px;transition:.25s;border:2px solid transparent;cursor:pointer;font-family:var(--body)}
+.btn-gold{background:var(--yellow);color:var(--slate-dd)}
+.btn-gold:hover{background:var(--gold);color:#fff}
+.btn-line{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:var(--yellow);color:var(--yellow)}
+.btn-dark{background:var(--slate);color:#fff}
+.btn-dark:hover{background:var(--slate-dd)}
+.btn svg{width:18px;height:18px}
+
+/* ghost hem shape */
+.hem{clip-path:url(#hem)}
+.notch{clip-path:polygon(0 0,calc(100% - 46px) 0,100% 46px,100% 100%,46px 100%,0 calc(100% - 46px))}
+
+/* ---------- top bar + header ---------- */
+.topbar{background:var(--slate-dd);color:#C9D3DA;font-size:.84rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:.55rem 0;gap:1rem}
+.topbar .live{display:flex;align-items:center;gap:.5rem}
+.topbar .dot{width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 4px rgba(247,219,73,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(247,219,73,0)}}
+.topbar .r{display:flex;gap:1.4rem}
+.topbar a:hover{color:var(--yellow)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:86px;gap:1.5rem}
+.logo img{height:58px;width:auto}
+nav ul{display:flex;gap:1.9rem;list-style:none}
+nav a{font-weight:600;font-size:.95rem;color:var(--slate);position:relative;padding:.3rem 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:.25s}
+nav a:hover::after,nav a.on::after{width:100%}
+.h-act{display:flex;align-items:center;gap:.8rem}
+.pill-res{font-weight:700;font-size:.88rem;color:var(--slate);border:1.5px solid var(--slate);padding:.6rem 1.1rem;border-radius:999px;transition:.2s}
+.pill-res:hover{background:var(--slate);color:#fff}
+.h-act .btn{padding:.75rem 1.25rem;font-size:.9rem}
+.burger{display:none;background:none;border:0;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:var(--slate);margin:6px 0}
+
+/* ---------- hero ---------- */
+.hero{background:var(--slate);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(600px 400px at 85% 20%,rgba(247,219,73,.12),transparent 70%),
+  radial-gradient(500px 500px at 0% 100%,rgba(0,0,0,.25),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:5.5rem 0 6.5rem}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:.45rem .95rem .45rem .5rem;border-radius:999px;font-size:.85rem;font-weight:600;color:#DDE4E9}
+.hero .eyebrow img{width:28px;height:28px;border-radius:50%;background:#fff;padding:2px}
+.hero h1{font-size:clamp(3rem,6.4vw,5.6rem);margin:1.4rem 0 1.3rem;font-weight:800}
+.hero h1 em.s{color:var(--yellow);font-size:1.08em}
+.hero h1 .ln{display:block}
+.hero p.lead{font-size:1.2rem;color:#C9D3DA;max-width:31rem}
+.hero .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin:2.2rem 0 2.6rem}
+.creds{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.cred{display:flex;align-items:center;gap:.7rem;background:#fff;color:var(--slate);border-radius:14px;padding:.55rem .95rem .55rem .55rem;font-size:.82rem;font-weight:700;line-height:1.2}
+.cred img{height:38px;width:auto;border-radius:8px}
+.cred small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+
+.hero-art{position:relative;height:600px}
+.hero-art .main{position:absolute;right:0;top:0;width:76%;height:100%;object-fit:cover;object-position:center 30%}
+.hero-art .side{position:absolute;left:0;bottom:46px;width:46%;aspect-ratio:4/3;object-fit:cover;border:6px solid var(--slate);z-index:2}
+.hero-art .ticket{position:absolute;left:4%;top:34px;z-index:3;background:var(--yellow);color:var(--slate-dd);padding:1rem 1.2rem;border-radius:16px;font-family:var(--head);transform:rotate(-4deg);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.ticket b{display:block;font-size:2.4rem;line-height:1;font-weight:800}
+.ticket span{font-size:.82rem;font-weight:700;letter-spacing:.04em;font-family:var(--body)}
+.hero-art .peter{position:absolute;right:-18px;bottom:-34px;width:150px;z-index:3;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 12px 22px rgba(0,0,0,.35))}
+@keyframes float{50%{transform:translateY(-14px) rotate(-3deg)}}
+
+/* ---------- marquee ---------- */
+.ribbon{background:var(--yellow);color:var(--slate-dd);overflow:hidden;border-block:2px solid var(--slate-dd)}
+.ribbon .track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.ribbon span{font-family:var(--head);font-weight:800;font-size:1.35rem;padding:1rem 1.6rem;display:flex;align-items:center;gap:1.6rem;white-space:nowrap;text-transform:uppercase;letter-spacing:.01em}
+.ribbon span img{width:30px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- about ---------- */
+.about{padding:7.5rem 0 6rem}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:start}
+.about-pics{position:relative;height:640px}
+.about-pics .a1{position:absolute;left:0;top:0;width:60%;height:82%;object-fit:cover}
+.about-pics .a2{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1/1;object-fit:cover;border:8px solid var(--paper)}
+.about-pics .yrs{position:absolute;right:0;top:4%;text-align:right}
+.yrs b{font-family:var(--head);font-size:6.5rem;line-height:.85;color:var(--slate);display:block;font-weight:800}
+.yrs b sup{font-size:.45em;color:var(--gold);vertical-align:top}
+.yrs span{font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.about h2{font-size:clamp(2.4rem,4.4vw,3.8rem);margin:1rem 0 1.6rem;color:var(--slate)}
+.about h2 em.s{color:var(--gold)}
+.about .quiet{font-family:var(--serif);font-style:italic;font-size:1.9rem;line-height:1.25;color:var(--slate);border-left:3px solid var(--yellow);padding:.2rem 0 .2rem 1.3rem;margin:2rem 0}
+.about p{color:var(--muted);font-size:1.07rem;margin-bottom:1rem}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:2.4rem}
+.facts div{padding:1.3rem 1rem 0 0}
+.facts div+div{padding-left:1.2rem;border-left:1px solid var(--line)}
+.facts b{font-family:var(--head);font-size:1.15rem;color:var(--slate);display:block}
+.facts span{font-size:.88rem;color:var(--muted)}
+
+/* ---------- industries ---------- */
+.ind{background:var(--slate-dd);color:#fff;padding:7rem 0;position:relative}
+.ind-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.5rem}
+.ind-head h2{font-size:clamp(2.3rem,4.2vw,3.6rem);max-width:19ch}
+.ind-head h2 em.s{color:var(--yellow)}
+.ind-head p{color:#AAB7C1;max-width:26rem}
+.ind-body{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
+.ind-list{list-style:none;border-top:1px solid rgba(255,255,255,.12)}
+.ind-list li{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:1rem;padding:1.5rem .4rem;border-bottom:1px solid rgba(255,255,255,.12);cursor:pointer;transition:.3s}
+.ind-list .n{font-family:var(--head);color:#6E808D;font-weight:700}
+.ind-list h3{font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:700;transition:.3s}
+.ind-list .ar{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:.3s}
+.ind-list .ar svg{width:18px}
+.ind-list li.on h3,.ind-list li:hover h3{color:var(--yellow);transform:translateX(8px)}
+.ind-list li.on .ar{background:var(--yellow);color:var(--slate-dd);border-color:var(--yellow)}
+.ind-list li.on .n{color:var(--yellow)}
+.ind-view{position:sticky;top:120px}
+.ind-view .frame{position:relative;aspect-ratio:4/5;overflow:hidden}
+.ind-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform 1.2s;transform:scale(1.06)}
+.ind-view img.on{opacity:1;transform:scale(1)}
+.ind-view .cap{margin-top:1.1rem;color:#AAB7C1;font-size:.95rem;min-height:3em}
+
+/* ---------- services bento ---------- */
+.svc{padding:7rem 0}
+.svc-top{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.svc-top h2{font-size:clamp(2.3rem,4.4vw,3.8rem);color:var(--slate)}
+.svc-top h2 em.s{color:var(--gold)}
+.svc-top p{color:var(--muted);font-size:1.05rem}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:175px;gap:18px}
+.tile{position:relative;overflow:hidden;border-radius:22px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:1.7rem;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,33,42,0) 30%,rgba(22,33,42,.88))}
+.tile:hover img{transform:scale(1.05)}
+.tile .k{font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow)}
+.tile h3{font-size:1.9rem;margin:.35rem 0 .3rem}
+.tile p{color:#D6DEE3;font-size:.95rem;max-width:30ch}
+.t1{grid-column:1/7;grid-row:1/3}
+.t2{grid-column:7/10;grid-row:1/3}
+.t3{grid-column:1/4;grid-row:3/5}
+.t4{grid-column:4/7;grid-row:3/5}
+.extras{grid-column:10/13;grid-row:1/5;background:var(--yellow);color:var(--slate-dd);border-radius:22px;padding:1.7rem;display:flex;flex-direction:column}
+.extras h3{font-size:1.7rem;margin-bottom:.3rem}
+.extras>p{font-size:.88rem;margin-bottom:1rem;color:#4B4320}
+.extras ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;margin-top:.4rem}
+.extras .pt{margin-top:auto;display:flex;align-items:center;gap:.8rem;padding-top:1.2rem;font-size:.85rem;font-weight:600}
+.extras .pt img{width:64px}
+.extras li{display:flex;justify-content:space-between;gap:.6rem;border-top:1px dashed rgba(22,33,42,.3);padding-top:.45rem;font-size:.86rem}
+.extras li b{font-weight:700}
+.extras li span{color:#5A5226;text-align:right}
+.t5{grid-column:7/10;grid-row:3/5;background:var(--slate);justify-content:space-between;gap:1rem;background-image:radial-gradient(circle at 100% 0,rgba(247,219,73,.25),transparent 60%)}
+.t5 .gi{width:84px;margin-bottom:auto}
+.t5::after{display:none}
+.t5 h3{font-size:1.7rem;margin:0 0 .4rem}
+.t5 p{font-size:.9rem}
+.t5 .btn{flex-shrink:0}
+
+/* ---------- hours ---------- */
+.hours{background:var(--mist);padding:6.5rem 0;position:relative;overflow:hidden}
+.hours .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.hours-pic{position:relative}
+.hours-pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:0 0 0 0}
+.hours-pic .faq{position:absolute;right:-30px;bottom:40px;background:#fff;padding:1.2rem 1.4rem;border-radius:18px;max-width:270px;box-shadow:0 24px 50px rgba(31,45,56,.18);font-size:.92rem}
+.hours-pic .faq b{display:block;font-family:var(--head);color:var(--slate);font-size:1.05rem;margin-bottom:.3rem}
+.hours h2{font-size:clamp(2.2rem,4vw,3.4rem);color:var(--slate);margin:1rem 0 1.2rem}
+.hours h2 em.s{color:var(--gold)}
+.hours p{color:var(--muted);font-size:1.05rem}
+.clock{margin-top:2.4rem;background:#fff;border-radius:22px;padding:1.6rem;border:1px solid var(--line)}
+.clock .bar{position:relative;height:56px;border-radius:14px;background:repeating-linear-gradient(90deg,#E4E9EC 0 calc(100%/24 - 2px),transparent calc(100%/24 - 2px) calc(100%/24));overflow:hidden}
+.clock .seg{position:absolute;top:0;bottom:0;border-radius:10px;display:grid;place-items:center;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.seg.biz{left:33.3%;width:37.5%;background:transparent;color:var(--muted);border:1.5px dashed #B9C4CB}
+.seg.am{left:0;width:33.3%;background:var(--slate);color:#fff}
+.seg.pm{left:70.8%;width:29.2%;background:var(--slate);color:#fff}
+.clock .ticks{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-top:.5rem;font-weight:600}
+.clock .keys{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}
+.clock .keys span{font-size:.84rem;font-weight:700;padding:.45rem .85rem;border-radius:999px;background:var(--mist);color:var(--slate)}
+.clock .keys span.hot{background:var(--yellow);color:var(--slate-dd)}
+
+/* ---------- proof ---------- */
+.proof{padding:7rem 0 6rem}
+.proof-head{text-align:center;max-width:46rem;margin:0 auto 3.6rem}
+.proof-head h2{font-size:clamp(2.2rem,4vw,3.4rem);color:var(--slate);margin-top:1rem}
+.proof-head h2 em.s{color:var(--gold)}
+.proof-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.feature{background:var(--slate);color:#fff;border-radius:26px;padding:3rem;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.feature .qm{font-family:var(--serif);font-size:9rem;line-height:.6;color:var(--yellow);height:60px}
+.feature blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.7rem,2.6vw,2.4rem);line-height:1.22;margin:1rem 0 2rem}
+.feature .who{margin-top:auto;display:flex;align-items:center;gap:1rem;border-top:1px solid rgba(255,255,255,.15);padding-top:1.4rem}
+.feature .who b{display:block;font-family:var(--head);font-size:1.1rem}
+.feature .who span{color:#AAB7C1;font-size:.9rem}
+.feature .stars{color:var(--yellow);letter-spacing:.2em;margin-left:auto}
+.feature img.gh{position:absolute;right:-30px;top:-20px;width:170px;opacity:.12;transform:rotate(12deg)}
+.side-q{display:flex;flex-direction:column;gap:22px}
+.q{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.6rem 1.7rem}
+.q p{font-size:1rem;color:var(--ink)}
+.q .by{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.88rem}
+.q .by b{color:var(--slate)}
+.q .by span{color:var(--gold);letter-spacing:.15em}
+.q.long{background:var(--paper);border-style:dashed}
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.badge{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.3rem 1.4rem;display:flex;align-items:center;gap:1rem}
+.badge img{height:46px;width:auto}
+.badge .ic{width:46px;height:46px;border-radius:12px;background:var(--mist);display:grid;place-items:center;color:var(--slate);flex-shrink:0}
+.badge .ic svg{width:24px}
+.badge b{display:block;font-family:var(--head);color:var(--slate);font-size:1rem;line-height:1.2}
+.badge span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- quote / steps ---------- */
+.quote{background:var(--slate);color:#fff;padding:7rem 0;position:relative;overflow:hidden}
+.quote::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(247,219,73,.14),transparent 70%)}
+.quote .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:4.5rem;position:relative;z-index:1}
+.quote h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:1rem 0 1.2rem}
+.quote h2 em.s{color:var(--yellow)}
+.quote .intro{color:#C2CDD5;font-size:1.05rem;margin-bottom:2.4rem}
+.path{list-style:none;position:relative;padding-left:0}
+.path li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:1.1rem;padding-bottom:1.8rem}
+.path li:not(:last-child)::before{content:"";position:absolute;left:27px;top:56px;bottom:0;border-left:2px dashed rgba(247,219,73,.45)}
+.path .no{width:56px;height:56px;border-radius:50% 50% 46% 46%/60% 60% 40% 40%;background:#fff;color:var(--slate);display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:1.2rem}
+.path li:last-child .no{background:var(--yellow)}
+.path h4{font-size:1.25rem;margin:.55rem 0 .25rem}
+.path p{color:#AAB7C1;font-size:.95rem}
+.form{background:#fff;color:var(--ink);border-radius:28px;padding:2.6rem;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.form h3{font-size:1.9rem;color:var(--slate)}
+.form .sub{color:var(--muted);font-size:.95rem;margin:.3rem 0 1.6rem}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg .full{grid-column:1/-1}
+label{display:block;font-size:.8rem;font-weight:700;color:var(--slate);margin-bottom:.35rem;letter-spacing:.02em}
+input,select,textarea{width:100%;font:inherit;font-size:.96rem;padding:.85rem 1rem;border:1.5px solid #D7DEE2;border-radius:12px;background:#FBFCFC;color:var(--ink);transition:.2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);background:#fff;box-shadow:0 0 0 4px rgba(247,219,73,.25)}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:.7rem;align-items:flex-start;background:var(--mist);border-radius:12px;padding:.9rem 1rem;font-size:.9rem;color:var(--slate);cursor:pointer}
+.chk input{width:18px;height:18px;margin-top:2px;accent-color:var(--slate)}
+.form .btn{width:100%;justify-content:center;margin-top:1.3rem;padding:1.05rem}
+.form .alt{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;font-size:.9rem;color:var(--muted)}
+.form .alt a{color:var(--slate);font-weight:700}
+.ok{display:none;margin-top:1rem;background:#EAF6EC;color:#24613A;border-radius:12px;padding:.9rem 1rem;font-size:.92rem;font-weight:600}
+
+/* ---------- instagram ---------- */
+.ig{padding:6.5rem 0 5rem;overflow:hidden}
+.ig-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.6rem}
+.ig-head h2{font-size:clamp(2.1rem,3.8vw,3.2rem);color:var(--slate)}
+.ig-head h2 em.s{color:var(--gold)}
+.ig-reel{display:flex;gap:16px;width:max-content;animation:slide 60s linear infinite}
+.ig-reel:hover{animation-play-state:paused}
+.ig-reel a{position:relative;width:250px;flex-shrink:0;border-radius:18px;overflow:hidden}
+.ig-reel a:nth-child(odd){margin-top:34px}
+.ig-reel img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:.5s}
+.ig-reel a:hover img{transform:scale(1.05)}
+
+/* ---------- footer ---------- */
+footer{background:#fff;border-top:1px solid var(--line);padding:4.5rem 0 0}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3.5rem}
+.f-grid .logo img{height:66px}
+.f-grid p{color:var(--muted);font-size:.95rem;margin-top:1.1rem;max-width:22rem}
+footer h5{font-family:var(--head);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+footer ul a{color:var(--slate);font-weight:500}
+footer ul a:hover{color:var(--gold)}
+.soc{display:flex;gap:.6rem;margin-top:1.3rem}
+.soc a{width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--slate);transition:.2s}
+.soc a:hover{background:var(--slate);color:#fff}
+.soc svg{width:18px;height:18px}
+.f-base{border-top:1px solid var(--line);padding:1.4rem 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.88rem;color:var(--muted)}
+.f-base a{color:var(--slate);font-weight:600}
+.f-base a:hover{color:var(--gold)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  nav{display:none}
+  .burger{display:block}
+  nav.open{display:block;position:absolute;top:86px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:1rem 4vw}
+  nav.open ul{flex-direction:column;gap:.9rem}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .t1{grid-column:1/-1;grid-row:auto}.t2,.t3,.t4,.t5,.extras{grid-column:span 3;grid-row:span 2}.t1{grid-row:span 2}
+  .badges{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .topbar .r a:first-child{display:none}
+  .hero .wrap,.about .wrap,.ind-body,.svc-top,.hours .wrap,.proof-grid,.quote .wrap{grid-template-columns:1fr}
+  .hero .wrap{padding:3.5rem 0 5rem}
+  .hero-art{height:480px}
+  .about-pics{height:520px}
+  .ind-head,.ig-head{flex-direction:column;align-items:start}
+  .ind-view{position:relative;top:0;order:-1}
+  .ind-view .frame{aspect-ratio:16/10}
+  .hours-pic .faq{right:12px}
+  .h-act .pill-res{display:none}
+}
+@media (max-width:600px){
+  .h-act .btn{display:none}
+  .logo img{height:46px}
+  .topbar .live span.t{display:none}
+  .hero-art{height:400px}
+  .hero-art .main{width:84%}
+  .hero-art .peter{width:100px;right:0}
+  .facts{grid-template-columns:1fr}
+  .facts div+div{border-left:0;padding-left:0}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto}
+  .tile,.extras,.t5{grid-column:1/-1!important;grid-row:auto!important;min-height:300px}
+  .extras,.t5{min-height:auto}
+  .t5{flex-direction:column;align-items:flex-start}
+  .badges{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr}
+  .form{padding:1.8rem}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .feature{padding:2rem}
+  .clock .seg{font-size:.6rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ghost hem clip path -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <clipPath id="hem" clipPathUnits="objectBoundingBox">
+    <path d="M0,0 H1 V0.93 Q0.9375,1 0.875,0.93 T0.75,0.93 T0.625,0.93 T0.5,0.93 T0.375,0.93 T0.25,0.93 T0.125,0.93 T0,0.93 Z"/>
+  </clipPath>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="live"><span class="dot"></span><span class="t">24/7 emergency availability across Calgary, AB</span></div>
+    <div class="r">
+      <a href="mailto:info@palca86cs.ca">info@palca86cs.ca</a>
+      <a href="tel:+18259642708">(825) 964-2708</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="https://www.palca86cs.ca" class="logo"><img src="images/logo.png" alt="Palca86 Cleaning Services Corp."></a>
+    <nav id="nav">
+      <ul>
+        <li><a href="https://www.palca86cs.ca" class="on">Home</a></li>
+        <li><a href="https://www.palca86cs.ca/commercial">Commercial</a></li>
+        <li><a href="https://www.palca86cs.ca/about">About</a></li>
+        <li><a href="https://www.palca86cs.ca/portfolio">Portfolio</a></li>
+        <li><a href="https://www.palca86cs.ca/testimonials">Testimonials</a></li>
+        <li><a href="https://www.palca86cs.ca/contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="h-act">
+      <a href="https://www.palca86cs.ca/services" class="pill-res">Residential</a>
+      <a href="#quote" class="btn btn-gold">Free Walk-through</a>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><img src="images/logo-icon.png" alt="">Calgary Commercial Cleaners</span>
+      <h1><span class="ln">Your <em class="s">Ghostly</em></span><span class="ln">Friendly</span><span class="ln">Cleaners</span></h1>
+      <p class="lead">Quiet, efficient &amp; spotless. Commercial cleaning for offices, aircraft hangars, medical facilities, manufacturing, schools and churches.</p>
+      <div class="ctas">
+        <a href="#quote" class="btn btn-gold">Get a Free Quote
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+18259642708" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          (825) 964-2708</a>
+      </div>
+      <div class="creds">
+        <div class="cred"><img src="images/isnetworld.jpg" alt="ISNetworld Member Contractor"><div>ISNetworld<small>Certified contractor</small></div></div>
+        <div class="cred"><img src="images/calgary-chamber.png" alt="Calgary Chamber Member Seal"><div>Calgary Chamber<small>Proud member</small></div></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="main hem" src="images/peter-scrubber.jpg" alt="Palca86 ghost cleaner driving a floor scrubber in a Calgary facility">
+      <img class="side notch" src="images/team-office.jpg" alt="Palca86 cleaning team">
+      <div class="ticket"><b>15+</b><span>years keeping Calgary spotless</span></div>
+      <img class="peter" src="images/logo-icon.png" alt="Peter the ghost">
+    </div>
+  </div>
+</section>
+
+<div class="ribbon">
+  <div class="track">
+    <span>Offices <img src="images/logo-icon.png" alt=""> Aircraft Hangars <img src="images/logo-icon.png" alt=""> Medical Facilities <img src="images/logo-icon.png" alt=""> Manufacturing <img src="images/logo-icon.png" alt=""> Schools <img src="images/logo-icon.png" alt=""> Churches <img src="images/logo-icon.png" alt=""></span>
+    <span>Offices <img src="images/logo-icon.png" alt=""> Aircraft Hangars <img src="images/logo-icon.png" alt=""> Medical Facilities <img src="images/logo-icon.png" alt=""> Manufacturing <img src="images/logo-icon.png" alt=""> Schools <img src="images/logo-icon.png" alt=""> Churches <img src="images/logo-icon.png" alt=""></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap">
+    <div class="about-pics rv">
+      <img class="a1 hem" src="images/duster-office.jpg" alt="Palca86 cleaner with a duster in an office">
+      <img class="a2 notch" src="images/kitchen-wipe.jpg" alt="Palca86 cleaner wiping a kitchen counter">
+      <div class="yrs"><b>15<sup>+</sup></b><span>Years of commercial<br>cleaning</span></div>
+    </div>
+    <div class="rv">
+      <span class="tag">About PalCa 86</span>
+      <h2>We Make Clean Feel Like <em class="s">Magic</em></h2>
+      <p>PalCa 86 is Calgary's ghostly friendly cleaning team, with over 15 years of commercial cleaning experience in offices, hangars, medical sites and more.</p>
+      <div class="quiet">The best clean is the one you barely notice.</div>
+      <p>We tailor every service to your space, from daily office maintenance and specialized hangar cleaning to one-time deep cleans, with 24/7 emergency availability when you need us.</p>
+      <div class="facts">
+        <div><b>Family-owned</b><span>Calgary team</span></div>
+        <div><b>WHMIS trained</b><span>Safety standards</span></div>
+        <div><b>Eco-friendly</b><span>Products we use</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="ind">
+  <div class="wrap">
+    <div class="ind-head rv">
+      <div>
+        <span class="tag">Where we work</span>
+        <h2 style="margin-top:1rem">Certified cleaning for Calgary's <em class="s">toughest</em> facilities</h2>
+      </div>
+      <p>From front offices to aircraft hangar floors, our team is trained for the spaces most cleaners avoid.</p>
+    </div>
+    <div class="ind-body">
+      <ul class="ind-list rv" id="indList">
+        <li class="on" data-i="0" data-c="Daily office maintenance, carpets and windows, done outside your business hours."><span class="n">01</span><h3>Offices</h3><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li data-i="1" data-c="Over 15 years of hangar work, including De Havilland Aircraft of Canada."><span class="n">02</span><h3>Aircraft Hangars</h3><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li data-i="2" data-c="Healthcare and medical facilities cleaned and ready for patients."><span class="n">03</span><h3>Medical Facilities</h3><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li data-i="3" data-c="Plants, manufacturing and industrial sites, handled by an ISNetworld certified team."><span class="n">04</span><h3>Manufacturing &amp; Industrial</h3><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li data-i="4" data-c="Classrooms, hallways and stairwells kept spotless for students and staff."><span class="n">05</span><h3>Schools</h3><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li data-i="5" data-c="Quiet, respectful cleaning for places of worship and community spaces."><span class="n">06</span><h3>Churches</h3><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+      </ul>
+      <div class="ind-view rv">
+        <div class="frame notch" id="indFrame">
+          <img class="on" src="images/carpet-extraction.jpg" alt="Office carpet cleaning">
+          <img src="images/hangar-safety.jpg" alt="Aircraft hangar cleaning">
+          <img src="images/ind-medical.jpg" alt="Medical facility cleaning">
+          <img src="images/warehouse-floor.jpg" alt="Manufacturing floor cleaning">
+          <img src="images/ind-school.jpg" alt="School cleaning">
+          <img src="images/ind-church.jpg" alt="Church cleaning">
+        </div>
+        <p class="cap" id="indCap">Daily office maintenance, carpets and windows, done outside your business hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="svc">
+  <div class="wrap">
+    <div class="svc-top rv">
+      <div>
+        <span class="tag">Our services</span>
+        <h2 style="margin-top:1rem">Cleaning, with a little <em class="s">haunting</em></h2>
+      </div>
+      <p>Every PalCa 86 service is tailored to your facility. Pick a regular plan, a one-time deep clean or add one of Peter's extras.</p>
+    </div>
+    <div class="bento">
+      <a href="https://www.palca86cs.ca/commercial" class="tile t1 rv"><img src="images/mop-floor.jpg" alt="Janitorial floor mopping"><span class="k">Janitorial services</span><h3>Wraith Workday</h3><p>Regular cleaning that keeps your workplace spotless day after day.</p></a>
+      <a href="https://www.palca86cs.ca/commercial" class="tile t2 rv"><img src="images/vacuum-office.jpg" alt="Deep cleaning an office"><span class="k">Deep cleaning</span><h3>Spector Scrub-down</h3><p>A top-to-bottom deep clean for every corner.</p></a>
+      <div class="extras rv">
+        <h3>Peter's Extras</h3>
+        <p>Add-ons for a complete clean.</p>
+        <ul>
+          <li><b>Grand Entrance Clean</b><span>Initial deep clean</span></li>
+          <li><b>Carpet Conjuring</b><span>Carpets</span></li>
+          <li><b>Crystal Clear Casements</b><span>Windows in &amp; out</span></li>
+          <li><b>Phantom Floor Finish</b><span>Wax &amp; polish</span></li>
+          <li><b>Fright-Free Fridge</b><span>Fridge interior</span></li>
+          <li><b>Cupboard Crypt Sweep</b><span>Cabinets</span></li>
+          <li><b>Wall Wisping</b><span>Full walls</span></li>
+        </ul>
+        <div class="pt"><img src="images/logo-icon.png" alt="Peter the ghost">Possible free seasonal carpet or window cleaning.</div>
+      </div>
+      <a href="https://www.palca86cs.ca/commercial" class="tile t3 rv"><img src="images/peter-hangar.jpg" alt="Peter the ghost cleaning a hangar floor"><span class="k">Hangars, plants &amp; manufacturing</span><h3>Hangar Haunt</h3><p>Specialized cleaning for large industrial floors.</p></a>
+      <a href="https://www.palca86cs.ca/commercial" class="tile t4 rv"><img src="images/breakroom.jpg" alt="Move-in ready facility"><span class="k">Move-ins &amp; move-outs</span><h3>Phantom Fresh Start</h3><p>Facility cleaning for moving in or out.</p></a>
+      <div class="tile t5 rv"><img class="gi" src="images/logo-icon.png" alt="" style="position:static;width:84px;height:auto"><div><h3>Book a FREE Walk-through</h3><p>No-charge on-site assessment, then a tailored quote.</p></div><a href="#quote" class="btn btn-gold">Book now</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS -->
+<section class="hours">
+  <div class="wrap">
+    <div class="hours-pic rv">
+      <img class="hem" src="images/stairs-vacuum.jpg" alt="Palca86 cleaner vacuuming stairs">
+      <div class="faq"><b>"Can you really work around my business hours?"</b>Yes. Early mornings, evenings and weekends, so your team walks into a clean space.</div>
+    </div>
+    <div class="rv">
+      <span class="tag">Flexible scheduling</span>
+      <h2>We clean while you're <em class="s">away</em></h2>
+      <p>Like a friendly ghost, we work quietly outside your business hours and are available 24/7 for emergencies. You barely notice we were there, except everything is spotless.</p>
+      <div class="clock">
+        <div class="bar">
+          <div class="seg am">Early mornings</div>
+          <div class="seg biz">Your business hours</div>
+          <div class="seg pm">Evenings</div>
+        </div>
+        <div class="ticks"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div>
+        <div class="keys"><span>Early mornings</span><span>Evenings</span><span>Weekends</span><span class="hot">24/7 emergency</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof">
+  <div class="wrap">
+    <div class="proof-head rv">
+      <span class="tag">Trusted &amp; certified</span>
+      <h2>Over 8 years of trust and <em class="s">spotless</em> spaces</h2>
+    </div>
+    <div class="proof-grid">
+      <div class="feature rv">
+        <img class="gh" src="images/logo-icon.png" alt="">
+        <div class="qm">&ldquo;</div>
+        <blockquote>Great all round service, always willing to go the extra mile to do any extra service even if its out of the scope of work.</blockquote>
+        <div class="who"><div><b>Mauro Pezzetta</b><span>De Havilland Aviation</span></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="side-q">
+        <div class="q long rv"><p>"Great Staff with care and pride in the work they do. Work ethic and requests are handled in a timely fashion... I have known/worked with different facilities Palca86 for over 8yrs and would recommend them for any business cleaning needs from Office to Industrial and shop related industries."</p><div class="by"><b>TSheehan</b><span>★★★★★</span></div></div>
+        <div class="q rv"><p>"Their team is punctual, polite and quality of cleaning is excellent. Very Dependable"</p><div class="by"><b>Jeff</b><span>★★★★★</span></div></div>
+        <div class="q rv"><p>"Overall, palca86 provided an excellent cleaning service. The cleaners are polite and efficient. highly recommend."</p><div class="by"><b>Nathan Kim</b><span>★★★★★</span></div></div>
+      </div>
+    </div>
+    <div class="badges">
+      <div class="badge rv"><img src="images/isnetworld.jpg" alt="ISNetworld"><div><b>ISNetworld</b><span>Certified contractor</span></div></div>
+      <div class="badge rv"><img src="images/calgary-chamber.png" alt="Calgary Chamber"><div><b>Calgary Chamber</b><span>Member</span></div></div>
+      <div class="badge rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div><b>WHMIS trained</b><span>Safety standards</span></div></div>
+      <div class="badge rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16l7-2 4-9 2 1-2 7 6-1 2-3 2 1-2 5-17 4z"/></svg></div><div><b>De Havilland</b><span>Aircraft of Canada client</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote" id="quote">
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">Get started</span>
+      <h2>How to get your own <em class="s">Ghostly Friendly</em> Cleaners</h2>
+      <p class="intro">Ready to experience the ghostly difference? Contact us today for a free quote.</p>
+      <ol class="path">
+        <li><span class="no">1</span><div><h4>Fill out the form or email us</h4><p>Tell us about your space at info@palca86cs.ca or right here.</p></div></li>
+        <li><span class="no">2</span><div><h4>Free walk-through</h4><p>A no-charge on-site assessment of your facility.</p></div></li>
+        <li><span class="no">3</span><div><h4>Adjustable quote</h4><p>A tailored quote you can adjust to fit your needs.</p></div></li>
+        <li><span class="no">4</span><div><h4>We start cleaning</h4><p>Your ghostly friendly team gets to work.</p></div></li>
+      </ol>
+    </div>
+    <form class="form rv" id="qForm">
+      <h3>Get a Free Quote!</h3>
+      <p class="sub">Prefer an online estimate? The walk-through is optional.</p>
+      <div class="fg">
+        <div><label for="fn">Full name</label><input id="fn" required placeholder="Your name"></div>
+        <div><label for="co">Company</label><input id="co" placeholder="Business name"></div>
+        <div><label for="em">Email</label><input id="em" type="email" required placeholder="you@company.ca"></div>
+        <div><label for="ph">Phone</label><input id="ph" type="tel" placeholder="(403) 000-0000"></div>
+        <div class="full"><label for="sv">Service</label>
+          <select id="sv">
+            <option>Wraith Workday (Regular cleaning)</option>
+            <option>Spector Scrub-down (Deep cleaning)</option>
+            <option>Hangar Haunt (Hangars, plants, manufacturing)</option>
+            <option>Phantom Fresh Start (Move-in / move-out)</option>
+            <option>Guestly Ghost (Airbnb / short stays)</option>
+            <option>Peter's Extras</option>
+          </select></div>
+        <div class="full"><label for="ms">Tell us about your space</label><textarea id="ms" placeholder="Facility type, size, preferred schedule..."></textarea></div>
+        <label class="chk full"><input type="checkbox" id="wt" checked> Book a FREE walk-through of my facility</label>
+      </div>
+      <button class="btn btn-dark" type="submit">Send my request
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="ok" id="ok">Thanks! Your email app is opening with your request.</div>
+      <div class="alt"><span>Or call <a href="tel:+18259642708">(825) 964-2708</a></span><a href="mailto:info@palca86cs.ca">info@palca86cs.ca</a></div>
+    </form>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="ig">
+  <div class="wrap ig-head rv">
+    <div>
+      <span class="tag">@palca86cs</span>
+      <h2 style="margin-top:1rem">Follow us on <em class="s">Instagram</em></h2>
+    </div>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener" class="btn btn-dark">See Peter's latest</a>
+  </div>
+  <div class="ig-reel">
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-1.jpg" alt="Spring cleaning season post"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-5.jpg" alt="Spring refresh post"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-2.jpg" alt="Happy Spring Calgary post"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-8.jpg" alt="How to get Palca 86 post"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-3.jpg" alt="Happy Canada Day post"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-6.jpg" alt="Peter cleaning an office"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-4.jpg" alt="Peter in a Calgary office"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-7.jpg" alt="Every Child Matters post"></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-1.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-5.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-2.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-8.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-3.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-6.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-4.jpg" alt=""></a>
+    <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener"><img src="images/ig-7.jpg" alt=""></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="https://www.palca86cs.ca" class="logo"><img src="images/logo.png" alt="Palca86 Cleaning Services Corp."></a>
+        <p>Your ghostly friendly cleaners. Quiet, efficient &amp; spotless commercial cleaning in Calgary, AB.</p>
+        <div class="soc">
+          <a href="https://www.facebook.com/palca86cs/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6 1-.6z"/></svg></a>
+          <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://ca.linkedin.com/company/palca86cs" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.8v1.7c.6-1 1.9-2 3.9-2 4 0 4.3 2.6 4.3 6V21h-4v-5.5c0-1.4 0-3.1-1.9-3.1s-2.1 1.5-2.1 3V21h-4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="https://www.palca86cs.ca">Home</a></li>
+          <li><a href="https://www.palca86cs.ca/commercial">Commercial</a></li>
+          <li><a href="https://www.palca86cs.ca/services">Residential</a></li>
+          <li><a href="https://www.palca86cs.ca/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>More</h5>
+        <ul>
+          <li><a href="https://www.palca86cs.ca/portfolio">Portfolio</a></li>
+          <li><a href="https://www.palca86cs.ca/testimonials">Testimonials</a></li>
+          <li><a href="https://www.palca86cs.ca/contact">Contact</a></li>
+          <li><a href="https://www.palca86cs.ca/english-privacy-policy">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+18259642708">(825) 964-2708</a></li>
+          <li><a href="mailto:info@palca86cs.ca">info@palca86cs.ca</a></li>
+          <li><span style="color:var(--slate)">Calgary, AB</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-base">
+      <span>&copy; 2025 PalCa 86 CS. All rights reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// industries hover swap
+const items=document.querySelectorAll('#indList li'),imgs=document.querySelectorAll('#indFrame img'),cap=document.getElementById('indCap');
+function setInd(li){items.forEach(x=>x.classList.remove('on'));li.classList.add('on');imgs.forEach((im,i)=>im.classList.toggle('on',i==li.dataset.i));cap.textContent=li.dataset.c;}
+items.forEach(li=>{li.addEventListener('mouseenter',()=>setInd(li));li.addEventListener('click',()=>setInd(li));});
+
+// quote form -> email
+document.getElementById('qForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value;
+  const body=`Name: ${v('fn')}\nCompany: ${v('co')}\nEmail: ${v('em')}\nPhone: ${v('ph')}\nService: ${v('sv')}\nFree walk-through: ${document.getElementById('wt').checked?'Yes':'No'}\n\n${v('ms')}`;
+  window.location.href='mailto:info@palca86cs.ca?subject='+encodeURIComponent('Free Quote Request - '+v('sv'))+'&body='+encodeURIComponent(body);
+  document.getElementById('ok').style.display='block';
+});
+</script>
+</body>
+</html>
