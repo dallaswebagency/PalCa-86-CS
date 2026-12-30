@@ -495,9 +495,13 @@ footer.site ul a:hover{color:var(--gold)}
   .topbar .wrap>span{display:none}
   .wt .call b{font-size:1.1rem}
   .f-base{flex-direction:column}
+  .form .btn{font-size:.92rem;padding:.95rem 1rem}
   .gallery{columns:2;column-gap:12px}
   .gallery figure{margin-bottom:12px;border-radius:14px}
   .gallery figcaption{padding:.6rem .7rem;font-size:.78rem}
   .gallery figcaption b{font-size:.86rem}
   .filters button{font-size:.84rem;padding:.5rem .9rem}
 }
+
+.wt .wrap>*,.split>*,.req>*,.story>*{min-width:0}
+@media (max-width:360px){.wrap{width:94vw}.form{padding:1.25rem}.qcard{padding:1.25rem}}

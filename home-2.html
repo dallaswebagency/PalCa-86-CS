@@ -106,9 +106,24 @@
   .ftab-panel .pic .badge{left:10px}
 }
 @media (max-width:600px){
-  .ftab-btns{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:0}
-  .ftab-btns button{white-space:nowrap;font-size:.95rem;padding:.8rem .8rem}
-  .steps4{grid-template-columns:1fr}
+  .ftab-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;border-bottom:0;margin:1.6rem 0 1.8rem}
+  .ftab-btns button{flex-direction:column;gap:.35rem;font-size:.8rem;line-height:1.2;padding:.75rem .3rem;border:1.5px solid var(--line);border-radius:14px;background:#fff;margin:0;text-align:center}
+  .ftab-btns button[aria-selected=true]{border-color:var(--slate);background:var(--yellow-l)}
+  .ftab-btns button .lg{display:none}
+  .ftab-panel{gap:1.8rem}
+  .ftab-panel .pic .badge{left:10px;bottom:10px;font-size:.78rem;padding:.6rem .8rem;max-width:200px}
+  .steps4{grid-template-columns:1fr;gap:10px;margin-top:2rem}
+  .steps4>div{display:grid;grid-template-columns:48px 1fr;column-gap:1rem;align-items:center;padding:1.1rem 1.2rem}
+  .steps4 .ic-b{margin:0;width:48px;height:48px;grid-row:span 2}
+  .steps4 h4{font-size:1.05rem;margin:0}
+  .h2hero h1{font-size:clamp(2.1rem,9.6vw,2.7rem)}
+  .h2hero::before{width:380px;height:380px;right:-160px;top:-140px}
+  .qcard h3{font-size:1.3rem;padding-right:60px}
+  .ftiles span{padding:.7rem .65rem;font-size:.86rem}
+  .night .clock .keys span{font-size:.78rem}
+  .windows b{font-size:1.02rem}
+  .qslide{padding:1.8rem 1.5rem}
+  .qslide blockquote{font-size:1.35rem}
   .qcard{padding:1.5rem}
   .qcard .row2{grid-template-columns:1fr}
   .strip figure,.strip figure:nth-child(even){height:160px}
@@ -177,8 +192,8 @@
   <div class="split rv" style="align-items:end"><div><span class="tag">Built for your site</span><h2>Pick your facility. See what's <em class="s">covered.</em></h2></div><p class="lead">Every plan starts from a walkthrough. Here's what we typically scope for each kind of site.</p></div>
   <div class="ftab-btns rv" role="tablist" aria-label="Facility types">
     <button role="tab" id="ftb-office" aria-controls="ft-office" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Offices</button>
-    <button role="tab" id="ftb-ind" aria-controls="ft-ind" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V10l6 4V10l6 4V5h4l2 16z"/><path d="M7 18h2M12 18h2"/></svg>Industrial &amp; Manufacturing</button>
-    <button role="tab" id="ftb-hangar" aria-controls="ft-hangar" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16l8-3V6a2 2 0 0 1 4 0v7l8 3v2l-8-2v4l2 1.5V22l-4-1-4 1v-1.5L10 19v-4l-8 2z"/></svg>Aircraft Hangars</button>
+    <button role="tab" id="ftb-ind" aria-controls="ft-ind" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V10l6 4V10l6 4V5h4l2 16z"/><path d="M7 18h2M12 18h2"/></svg>Industrial<span class="lg">&nbsp;&amp; Manufacturing</span></button>
+    <button role="tab" id="ftb-hangar" aria-controls="ft-hangar" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16l8-3V6a2 2 0 0 1 4 0v7l8 3v2l-8-2v4l2 1.5V22l-4-1-4 1v-1.5L10 19v-4l-8 2z"/></svg><span class="lg">Aircraft&nbsp;</span>Hangars</button>
   </div>
   <div class="ftab-panel" role="tabpanel" id="ft-office" aria-labelledby="ftb-office"><div class="pic"><img src="images/duster-office.jpg" alt="PalCa 86 cleaner in an office" loading="lazy"><div class="badge"><b>Early mornings or evenings</b>Scheduled around your staff</div></div><div><span class="label">Office &amp; corporate</span><h3 class="mt1">Cleaning that fits around your workday</h3><p>Your team arrives to a clean office, and we are gone before the first meeting.</p><ul class="ticks two"><li>Workstations &amp; desks</li><li>Washrooms</li><li>Kitchens &amp; breakrooms</li><li>Entrances &amp; lobbies</li><li>Floors</li><li>Garbage &amp; recycling</li></ul><div class="ctas mt2"><a class="btn btn-dark" href="office-cleaning.html">Office cleaning <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="request-a-walkthrough.html">Request a walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div>
   <div class="ftab-panel" role="tabpanel" id="ft-ind" aria-labelledby="ftb-ind" hidden><div class="pic"><img src="images/warehouse-floor.jpg" alt="Clean industrial aisle" loading="lazy"><div class="badge"><b>ISNetworld &amp; WHMIS</b>Member contractor, trained team</div></div><div><span class="label">Plants &amp; production</span><h3 class="mt1">Scoped around your shifts and site rules</h3><p>Areas covered, site access and scheduling are agreed on site before work starts.</p><ul class="ticks two"><li>Offices &amp; meeting rooms</li><li>Washrooms &amp; change rooms</li><li>Lunchrooms &amp; staff areas</li><li>Agreed production floor areas</li><li>Floor scrubbing</li><li>Entrances &amp; corridors</li></ul><div class="ctas mt2"><a class="btn btn-dark" href="industrial-manufacturing-cleaning.html">Industrial cleaning <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="request-a-walkthrough.html">Request a walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div>
