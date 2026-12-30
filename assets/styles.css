@@ -455,3 +455,49 @@ footer.site ul a:hover{color:var(--gold)}
 .qa .qn .ic-b{margin-bottom:.8rem}
 .tl-item .ic-b{background:var(--yellow);color:var(--slate-dd)}
 .dark .ic-b{background:rgba(247,219,73,.14);color:var(--yellow)}
+
+/* ---------- mobile polish ---------- */
+@media (max-width:900px){
+  .phero .wrap{padding:3rem 0 3.5rem}
+  .split{gap:2.5rem}
+  .hero-art{margin-top:.5rem}
+  .tl-item{padding:2.2rem 0}
+  .qa>div{padding:1.4rem 0}
+  .wt{padding:4.5rem 0}
+  .wt .wrap{gap:2.5rem}
+  .sec-sm{padding:3rem 0}
+  .peter-card h2{font-size:1.8rem}
+  .faq summary{font-size:1.08rem}
+}
+@media (max-width:600px){
+  .sec{padding:3.6rem 0}
+  h1{font-size:clamp(2.1rem,9vw,2.6rem)}
+  .hhero h1{font-size:clamp(2.2rem,9.4vw,2.8rem)}
+  h2{font-size:clamp(1.7rem,7.4vw,2.1rem)}
+  p.lead{font-size:1.03rem}
+  .ctas{flex-direction:column;align-items:stretch}
+  .ctas .btn{width:100%}
+  .ctas .link{align-self:flex-start}
+  .form input,.form select,.form textarea{font-size:16px}
+  .clock{padding:1.1rem}
+  .clock .bar{height:46px}
+  .seg.biz{font-size:0!important}
+  .path{min-height:340px;padding:1.5rem}
+  .path h3{font-size:1.5rem}
+  .card,.q{padding:1.4rem}
+  .board>div{padding:1.4rem}
+  .peter-card{padding:1.8rem 1.4rem}
+  .compare h3{font-size:1.4rem}
+  .tl-item h3{font-size:1.45rem}
+  .story .pics{height:320px}
+  .hero-art .note{top:12px;left:0}
+  .topbar .wrap{justify-content:center}
+  .topbar .wrap>span{display:none}
+  .wt .call b{font-size:1.1rem}
+  .f-base{flex-direction:column}
+  .gallery{columns:2;column-gap:12px}
+  .gallery figure{margin-bottom:12px;border-radius:14px}
+  .gallery figcaption{padding:.6rem .7rem;font-size:.78rem}
+  .gallery figcaption b{font-size:.86rem}
+  .filters button{font-size:.84rem;padding:.5rem .9rem}
+}

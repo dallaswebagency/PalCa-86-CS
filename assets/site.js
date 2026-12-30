@@ -22,6 +22,16 @@
     });
   });
 
+  // prefill the walkthrough form from ?facility=&location=&frequency= (Home 2 quick form)
+  try{
+    var q=new URLSearchParams(location.search);
+    ['facility','location','frequency'].forEach(function(k){
+      var val=q.get(k),el=document.querySelector('form.form [name="'+k+'"]');
+      if(!val||!el)return;
+      if(el.tagName==='SELECT'){for(var i=0;i<el.options.length;i++){if(el.options[i].text===val){el.selectedIndex=i;}}}else{el.value=val;}
+    });
+  }catch(e){}
+
   // work gallery filter
   var fb=document.querySelectorAll('.filters button');
   fb.forEach(function(b){b.addEventListener('click',function(){

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commercial Cleaning Calgary | PalCa 86 CS (Home 2)</title>
+<meta name="description" content="Recurring commercial cleaning for Calgary offices, industrial and manufacturing facilities, and aircraft hangars. Request a free facility walkthrough.">
+<link rel="icon" href="images/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+/* Home 2 */
+.h2hero{background:var(--paper);position:relative;overflow:hidden}
+.h2hero::before{content:"";position:absolute;right:-180px;top:-220px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(247,219,73,.35),transparent 65%)}
+.h2hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center;padding:4.5rem 0 3.5rem}
+.h2hero .sig{background:#fff;border-color:var(--line);color:var(--slate)}
+.h2hero h1{color:var(--slate-dd);font-size:clamp(2.6rem,5.6vw,4.9rem);margin:1.2rem 0 1.2rem}
+.h2hero h1 em.s{color:var(--gold)}
+.h2hero p.lead{color:var(--muted)}
+.h2hero .ctas{margin-top:2rem}
+.h2hero .proof{margin-top:1.8rem}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:2rem;box-shadow:0 30px 70px rgba(22,33,42,.14);position:relative}
+.qcard .peek{position:absolute;right:-22px;top:-40px;width:96px;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 10px 18px rgba(0,0,0,.2))}
+.qcard h3{color:var(--slate);font-size:1.5rem}
+.qcard>p{color:var(--muted);font-size:.94rem;margin:.3rem 0 1.3rem}
+.qcard .lbl{display:block;font-size:.8rem;font-weight:700;color:var(--slate);margin:1rem 0 .5rem}
+.ftiles{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.ftiles label{position:relative;cursor:pointer}
+.ftiles input{position:absolute;opacity:0;pointer-events:none}
+.ftiles span{display:flex;align-items:center;gap:.6rem;border:1.5px solid #D7DEE2;border-radius:14px;padding:.75rem .8rem;font-weight:700;font-size:.9rem;color:var(--slate);transition:.2s;background:#FBFCFC}
+.ftiles span svg{width:22px;height:22px;flex-shrink:0;color:var(--gold)}
+.ftiles input:checked+span{border-color:var(--slate);background:var(--yellow-l);box-shadow:0 0 0 3px rgba(247,219,73,.45)}
+.ftiles input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.qcard input[type=text],.qcard select{width:100%;font:inherit;font-size:16px;padding:.8rem 1rem;border:1.5px solid #D7DEE2;border-radius:12px;background:#FBFCFC;color:var(--ink)}
+.qcard .row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.qcard .btn{width:100%;margin-top:1.3rem}
+.qcard .fine{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.8rem}
+
+.h2hero .wrap.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:14px;padding:0 0 5rem;align-items:start}
+.strip figure{position:relative;border-radius:22px;overflow:hidden;height:300px}
+.strip figure:nth-child(even){margin-top:40px;height:260px}
+.strip img{width:100%;height:100%;object-fit:cover}
+.strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--slate);font-weight:700;font-size:.82rem;padding:.4rem .75rem;border-radius:999px}
+
+.ftabs-sec{background:#fff}
+.ftab-btns{display:flex;gap:.5rem;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:2.2rem 0 2.5rem}
+.ftab-btns button{background:none;border:0;border-bottom:3px solid transparent;padding:.9rem 1.1rem;font-family:var(--head);font-weight:700;font-size:1.05rem;color:var(--muted);cursor:pointer;display:flex;align-items:center;gap:.55rem;margin-bottom:-1px}
+.ftab-btns button svg{width:20px;height:20px}
+.ftab-btns button[aria-selected=true]{color:var(--slate);border-bottom-color:var(--yellow)}
+.ftab-panel{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.ftab-panel[hidden]{display:none}
+.ftab-panel .pic{position:relative}
+.ftab-panel .pic img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:50% 50% 50% 50%/12% 12% 12% 12%}
+.ftab-panel .pic .badge{position:absolute;left:-14px;bottom:24px;background:var(--slate);color:#fff;border-radius:16px;padding:.8rem 1rem;font-size:.85rem;font-weight:600;max-width:230px;box-shadow:0 18px 40px rgba(22,33,42,.25)}
+.ftab-panel .pic .badge b{display:block;color:var(--yellow);font-family:var(--head);font-size:1rem}
+.ftab-panel h3{font-size:clamp(1.6rem,2.6vw,2.2rem);color:var(--slate)}
+.ftab-panel p{color:var(--muted);margin-top:.8rem}
+
+.night{background:var(--slate-dd);color:#fff;position:relative;overflow:hidden}
+.night::after{content:"";position:absolute;inset:auto -100px -200px auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(247,219,73,.12),transparent 70%)}
+.night .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.night .clock{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}
+.night .clock .bar{background:repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 calc(100%/24 - 2px),transparent calc(100%/24 - 2px) calc(100%/24))}
+.night .seg.am,.night .seg.pm{background:var(--yellow);color:var(--slate-dd)}
+.night .seg.biz{color:#AAB7C1;border-color:rgba(255,255,255,.25)}
+.night .clock .ticks2{color:#AAB7C1}
+.night .clock .keys span{background:rgba(255,255,255,.08);color:#fff}
+.windows{display:grid;gap:1rem;margin-top:2rem}
+.windows>div{display:flex;gap:1rem;align-items:flex-start}
+.windows .ic-b{margin:0;background:rgba(247,219,73,.14);color:var(--yellow)}
+.windows b{font-family:var(--head);font-size:1.1rem;display:block}
+.windows span{color:#AAB7C1;font-size:.95rem}
+
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:3rem}
+.steps4>div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.6rem;position:relative}
+.steps4>div::after{content:"";position:absolute;right:-14px;top:50%;width:10px;height:10px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:translateY(-50%) rotate(45deg)}
+.steps4>div:last-child::after{display:none}
+.steps4 h4{font-size:1.15rem;color:var(--slate);margin-bottom:.3rem}
+.steps4 p{color:var(--muted);font-size:.93rem}
+
+.qslide{background:var(--yellow);border-radius:30px;padding:3.5rem;display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center;position:relative}
+.qslide .peter{width:150px}
+.qslide blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.25;color:var(--slate-dd)}
+.qslide .who{margin-top:1.2rem;display:flex;align-items:center;gap:1rem;font-weight:700;color:var(--slate-dd)}
+.qslide .who span{color:#7A5A00;letter-spacing:.14em}
+.qslide .nav{display:flex;gap:.5rem;margin-top:1.6rem}
+.qslide .nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--slate-dd);background:none;cursor:pointer;display:grid;place-items:center;color:var(--slate-dd)}
+.qslide .nav button:hover{background:var(--slate-dd);color:var(--yellow)}
+.qslide .nav svg{width:18px}
+.qslide .dots{display:flex;gap:.4rem;align-items:center;margin-left:.6rem}
+.qslide .dots i{width:8px;height:8px;border-radius:50%;background:rgba(22,33,42,.25)}
+.qslide .dots i.on{background:var(--slate-dd);width:22px;border-radius:4px}
+.q-item[hidden]{display:none}
+
+@media (max-width:900px){
+  .h2hero .wrap,.ftab-panel,.night .wrap{grid-template-columns:1fr}
+  .h2hero .wrap{padding:3rem 0 3rem;gap:2.5rem}
+  .qcard .peek{right:6px;top:-48px;width:80px}
+  .h2hero .wrap.strip{grid-template-columns:1fr 1fr;padding-bottom:3.5rem;gap:10px}
+  .strip figure,.strip figure:nth-child(even){height:200px;margin-top:0}
+  .steps4{grid-template-columns:1fr 1fr}
+  .steps4>div::after{display:none}
+  .qslide{grid-template-columns:1fr;padding:2.2rem;text-align:left}
+  .qslide .peter{width:90px}
+  .ftab-panel .pic .badge{left:10px}
+}
+@media (max-width:600px){
+  .ftab-btns{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:0}
+  .ftab-btns button{white-space:nowrap;font-size:.95rem;padding:.8rem .8rem}
+  .steps4{grid-template-columns:1fr}
+  .qcard{padding:1.5rem}
+  .qcard .row2{grid-template-columns:1fr}
+  .strip figure,.strip figure:nth-child(even){height:160px}
+  .ftab-panel .pic img{border-radius:22px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="hem" clipPathUnits="objectBoundingBox"><path d="M0,0 H1 V0.93 Q0.9375,1 0.875,0.93 T0.75,0.93 T0.625,0.93 T0.5,0.93 T0.375,0.93 T0.25,0.93 T0.125,0.93 T0,0.93 Z"/></clipPath></svg>
+<div class="topbar"><div class="wrap"><span>Commercial cleaning across Calgary, AB</span><div class="r"><a href="mailto:info@palca86cs.ca">info@palca86cs.ca</a><a href="tel:+18259642708">(825) 964-2708</a></div></div></div>
+<header class="site"><div class="wrap">
+  <a href="index.html" class="logo" aria-label="PalCa 86 home"><img src="images/logo.png" alt="Palca86 Cleaning Services Corp." width="542" height="178"></a>
+  <nav class="main" aria-label="Main"><ul>
+    <li class="dd"><button type="button" aria-haspopup="true">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu"><li><a href="commercial.html">Commercial Cleaning Calgary<small>Recurring janitorial programs</small></a></li><li><a href="office-cleaning.html">Office Cleaning<small>Offices and corporate spaces</small></a></li><li><a href="industrial-manufacturing-cleaning.html">Industrial & Manufacturing<small>Plants and production facilities</small></a></li><li><a href="aircraft-hangar-cleaning.html">Aircraft Hangar & Aviation Facility<small>Hangar floors, offices and crew areas</small></a></li><li><a href="deep-cleaning-floor-care.html">Deep Cleaning & Floor Care<small>One-time resets and floor finishing</small></a></li></ul></li>
+    <li><a href="how-it-works.html">How It Works</a></li><li><a href="our-work.html">Our Work</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li><li><a href="blog.html">Blog</a></li>
+  </ul></nav>
+  <div class="h-act">
+    <a class="h-phone" href="tel:+18259642708"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(825) 964-2708</a>
+    <a href="request-a-walkthrough.html" class="btn btn-gold">Request a Walkthrough</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+<main>
+
+<section class="h2hero"><div class="wrap">
+  <div>
+    <span class="sig"><img src="images/logo-icon.png" alt="">Your Ghostly Friendly Cleaners</span>
+    <h1>A cleaner Calgary facility, on <em class="s">your</em> schedule</h1>
+    <p class="lead">Recurring commercial cleaning for offices, industrial and manufacturing facilities, and aircraft hangars. Family-owned, quiet and easy to reach.</p>
+    <div class="ctas"><a href="#quick" class="btn btn-dark">Request a free walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="tel:+18259642708" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(825) 964-2708</a></div>
+    <div class="proof">
+  <span class="chip"><img src="images/isnetworld.jpg" alt="ISNetworld Member Contractor">ISNetworld member contractor</span>
+  <span class="chip"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>WHMIS trained team</span>
+  <span class="chip"><img src="images/calgary-chamber.png" alt="Calgary Chamber member seal">Calgary Chamber member</span>
+  <span class="chip"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>Family-owned</span>
+</div>
+  </div>
+  <form class="qcard" id="quick" action="request-a-walkthrough.html" method="get">
+    <img class="peek" src="images/logo-icon.png" alt="">
+    <h3>Start your free walkthrough</h3>
+    <p>Three quick answers. We'll take it from there.</p>
+    <span class="lbl">What kind of facility?</span>
+    <div class="ftiles" role="radiogroup" aria-label="Facility type">
+      <label><input type="radio" name="qfacility" value="Office or corporate space" checked><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Office</span></label>
+      <label><input type="radio" name="qfacility" value="Industrial or manufacturing facility"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V10l6 4V10l6 4V5h4l2 16z"/><path d="M7 18h2M12 18h2"/></svg>Industrial</span></label>
+      <label><input type="radio" name="qfacility" value="Aircraft hangar or aviation facility"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16l8-3V6a2 2 0 0 1 4 0v7l8 3v2l-8-2v4l2 1.5V22l-4-1-4 1v-1.5L10 19v-4l-8 2z"/></svg>Hangar</span></label>
+      <label><input type="radio" name="qfacility" value="Other commercial facility"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 21V4a1 1 0 0 1 1-1h9l4 3v15M3 21h18M14 12h.01"/></svg>Other</span></label>
+    </div>
+    <div class="row2">
+      <div><label class="lbl" for="q-loc">Where in Calgary?</label><input type="text" id="q-loc" name="location" placeholder="e.g. NE Calgary"></div>
+      <div><label class="lbl" for="q-fq">How often?</label><select id="q-fq" name="frequency"><option>Not sure yet</option><option>Daily</option><option>Several times a week</option><option>Weekly</option><option>Every two weeks</option><option>Monthly</option><option>One-time deep clean</option></select></div>
+    </div>
+    <input type="hidden" name="facility" value="Office or corporate space">
+    <button class="btn btn-gold" type="submit">Continue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <p class="fine">No cost, no obligation. Takes about a minute.</p>
+  </form>
+</div>
+<div class="wrap strip">
+  <figure class="rv"><img src="images/team-office.jpg" alt="The PalCa 86 cleaning team"><figcaption>Our Calgary team</figcaption></figure>
+  <figure class="rv"><img src="images/vacuum-office.jpg" alt="Vacuuming an office" loading="lazy"><figcaption>Offices</figcaption></figure>
+  <figure class="rv"><img src="images/peter-scrubber.jpg" alt="Floor scrubbing an industrial facility" loading="lazy" style="object-position:center 60%"><figcaption>Industrial floors</figcaption></figure>
+  <figure class="rv"><img src="images/peter-hangar.jpg" alt="Peter cleaning a hangar floor" loading="lazy"><figcaption>Aircraft hangars</figcaption></figure>
+</div></section>
+
+<section class="sec ftabs-sec"><div class="wrap">
+  <div class="split rv" style="align-items:end"><div><span class="tag">Built for your site</span><h2>Pick your facility. See what's <em class="s">covered.</em></h2></div><p class="lead">Every plan starts from a walkthrough. Here's what we typically scope for each kind of site.</p></div>
+  <div class="ftab-btns rv" role="tablist" aria-label="Facility types">
+    <button role="tab" id="ftb-office" aria-controls="ft-office" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Offices</button>
+    <button role="tab" id="ftb-ind" aria-controls="ft-ind" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V10l6 4V10l6 4V5h4l2 16z"/><path d="M7 18h2M12 18h2"/></svg>Industrial &amp; Manufacturing</button>
+    <button role="tab" id="ftb-hangar" aria-controls="ft-hangar" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16l8-3V6a2 2 0 0 1 4 0v7l8 3v2l-8-2v4l2 1.5V22l-4-1-4 1v-1.5L10 19v-4l-8 2z"/></svg>Aircraft Hangars</button>
+  </div>
+  <div class="ftab-panel" role="tabpanel" id="ft-office" aria-labelledby="ftb-office"><div class="pic"><img src="images/duster-office.jpg" alt="PalCa 86 cleaner in an office" loading="lazy"><div class="badge"><b>Early mornings or evenings</b>Scheduled around your staff</div></div><div><span class="label">Office &amp; corporate</span><h3 class="mt1">Cleaning that fits around your workday</h3><p>Your team arrives to a clean office, and we are gone before the first meeting.</p><ul class="ticks two"><li>Workstations &amp; desks</li><li>Washrooms</li><li>Kitchens &amp; breakrooms</li><li>Entrances &amp; lobbies</li><li>Floors</li><li>Garbage &amp; recycling</li></ul><div class="ctas mt2"><a class="btn btn-dark" href="office-cleaning.html">Office cleaning <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="request-a-walkthrough.html">Request a walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div>
+  <div class="ftab-panel" role="tabpanel" id="ft-ind" aria-labelledby="ftb-ind" hidden><div class="pic"><img src="images/warehouse-floor.jpg" alt="Clean industrial aisle" loading="lazy"><div class="badge"><b>ISNetworld &amp; WHMIS</b>Member contractor, trained team</div></div><div><span class="label">Plants &amp; production</span><h3 class="mt1">Scoped around your shifts and site rules</h3><p>Areas covered, site access and scheduling are agreed on site before work starts.</p><ul class="ticks two"><li>Offices &amp; meeting rooms</li><li>Washrooms &amp; change rooms</li><li>Lunchrooms &amp; staff areas</li><li>Agreed production floor areas</li><li>Floor scrubbing</li><li>Entrances &amp; corridors</li></ul><div class="ctas mt2"><a class="btn btn-dark" href="industrial-manufacturing-cleaning.html">Industrial cleaning <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="request-a-walkthrough.html">Request a walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div>
+  <div class="ftab-panel" role="tabpanel" id="ft-hangar" aria-labelledby="ftb-hangar" hidden><div class="pic"><img src="images/hangar-safety.jpg" alt="PalCa 86 cleaner in a hangar" loading="lazy"><div class="badge"><b>Hangar Haunt</b>Facility cleaning for aviation sites</div></div><div><span class="label">Aviation facilities</span><h3 class="mt1">Hangar facilities kept spotless</h3><p>Experience cleaning aircraft hangars, manufacturing facilities and offices.</p><ul class="ticks two"><li>Hangar floors &amp; scrubbing</li><li>Offices &amp; meeting rooms</li><li>Crew rooms &amp; staff areas</li><li>Washrooms &amp; change rooms</li><li>Entrances &amp; stairwells</li><li>Escorts &amp; check-in agreed</li></ul><div class="ctas mt2"><a class="btn btn-dark" href="aircraft-hangar-cleaning.html">Hangar cleaning <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="request-a-walkthrough.html">Request a walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div>
+  <div class="also rv">Also cleaning: <a href="commercial.html">Medical facilities</a><a href="commercial.html">Schools</a><a href="commercial.html">Churches</a><a href="deep-cleaning-floor-care.html">Deep cleaning &amp; floor care</a></div>
+</div></section>
+
+<section class="sec night"><div class="wrap">
+  <div class="rv"><span class="tag">Like a friendly ghost</span><h2>We do our best work while you're <em class="s">away</em></h2>
+    <p class="lead mt1">Cleaning windows are planned around your operating hours, so your team walks into a clean space.</p>
+    <div class="windows">
+      <div><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Early mornings</b><span>Done before your doors open.</span></div></div>
+      <div><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></span><div><b>Evenings &amp; weekends</b><span>After the last shift heads home.</span></div></div>
+      <div><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span><div><b>Changes, handled</b><span>New hours or a new tenant? We update the plan with you.</span></div></div>
+    </div></div>
+  <div class="clock rv">
+    <div class="bar"><div class="seg am">Early mornings</div><div class="seg biz">Your operating hours</div><div class="seg pm">Evenings</div></div>
+    <div class="ticks2"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div>
+    <div class="keys"><span>Daily</span><span>Several times a week</span><span>Weekly</span><span>Every two weeks</span><span>Monthly</span></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="center rv" style="max-width:44rem;margin:0 auto"><span class="tag">How it works</span><h2>Four steps to a routine you don't have to <em class="s">think about</em></h2></div>
+  <div class="steps4">
+    <div class="rv"><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></span><h4>Request a walkthrough</h4><p>The short form or a quick call.</p></div>
+    <div class="rv"><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><h4>Free on-site visit</h4><p>We see your space and schedule.</p></div>
+    <div class="rv"><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><h4>Adjustable quote</h4><p>Tailored to your site. Tweak it to fit.</p></div>
+    <div class="rv"><span class="ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></span><h4>We start cleaning</h4><p>Your ghostly friendly team gets to work.</p></div>
+  </div>
+  <div class="center mt3 rv"><a class="link" href="how-it-works.html">How recurring service works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+
+<section class="sec-sm"><div class="wrap">
+  <div class="qslide rv" id="qslide">
+    <img class="peter" src="images/logo-icon.png" alt="Peter the ghost">
+    <div>
+      <div class="q-item"><blockquote>&ldquo;Their team is punctual, polite and quality of cleaning is excellent. Very Dependable&rdquo;</blockquote><div class="who">Jeff <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div>
+      <div class="q-item" hidden><blockquote>&ldquo;Great Staff with care and pride in the work they do. Work ethic and requests are handled in a timely fashion.&rdquo;</blockquote><div class="who">T. Sheehan <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div>
+      <div class="q-item" hidden><blockquote>&ldquo;Overall, palca86 provided an excellent cleaning service. The cleaners are polite and efficient. highly recommend.&rdquo;</blockquote><div class="who">Nathan Kim <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div>
+      <div class="nav"><button type="button" data-d="-1" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-d="1" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><span class="dots"><i class="on"></i><i></i><i></i></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap split top">
+  <div class="rv"><span class="tag">About PalCa 86</span><h2>Family-owned. Calgary-based. <em class="s">Easy</em> to reach.</h2>
+    <p class="lead mt1">We have experience cleaning aircraft hangars, manufacturing facilities and offices, and we tailor every plan to the space in front of us.</p>
+    <div class="ctas mt2"><a class="btn btn-dark" href="about.html">Meet the team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="our-work.html">See our work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+  <div class="rv"><div class="faq"><details><summary>What areas of Calgary do you serve?</summary><p>We clean commercial facilities across Calgary, AB. Tell us where your site is in the walkthrough form and we'll confirm it fits our routes.</p></details><details><summary>Can you clean outside our business hours?</summary><p>Yes. We schedule around your operations, including early mornings, evenings and weekends, so your team walks into a clean space.</p></details><details><summary>Is the walkthrough really free?</summary><p>Yes. The walkthrough is a no-charge visit to see your space and talk through your schedule before we prepare a quote.</p></details></div><div class="mt2"><a class="link" href="faq.html">See all questions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+</div></section>
+<section class="wt" id="walkthrough"><div class="wrap">
+  <div class="side rv">
+    <span class="tag">Free facility walkthrough</span>
+    <h2>Ready for a cleaner, calmer facility?</h2>
+    <p>Every recurring plan starts on site. We see how your space runs, talk through your schedule, and put together a quote built around it.</p>
+    <ul>
+      <li><span class="num">1</span><div><b>Send the short form</b><span>Facility type, location and how often you need cleaning.</span></div></li>
+      <li><span class="num">2</span><div><b>We walk the site with you</b><span>Priority areas, cleaning windows and site requirements.</span></div></li>
+      <li><span class="num">3</span><div><b>You get a tailored quote</b><span>Adjust it until it fits your facility and budget.</span></div></li>
+    </ul>
+    <a class="call" href="tel:+18259642708"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Rather call?</small><b>(825) 964-2708</b></div></a>
+  </div>
+  <div class="rv"><form class="form" novalidate>
+  <h3>Request a free facility walkthrough</h3><p class="sub">Tell us a little about your facility. We'll follow up to book a time to walk the site.</p>
+  <div class="fg">
+    <div><label for="f-co">Company</label><input id="f-co" name="company" required autocomplete="organization" placeholder="Business name"></div>
+    <div><label for="f-nm">Your name</label><input id="f-nm" name="name" required autocomplete="name" placeholder="Full name"></div>
+    <div><label for="f-em">Work email</label><input id="f-em" name="email" type="email" required autocomplete="email" placeholder="you@company.ca"></div>
+    <div><label for="f-ph">Phone</label><input id="f-ph" name="phone" type="tel" autocomplete="tel" placeholder="(403) 000-0000"></div>
+    <div><label for="f-ft">Facility type</label><select id="f-ft" name="facility"><option value="" disabled selected>Choose one</option><option>Office or corporate space</option><option>Industrial or manufacturing facility</option><option>Aircraft hangar or aviation facility</option><option>Medical facility</option><option>School</option><option>Church</option><option>Other commercial facility</option></select></div>
+    <div><label for="f-lo">Facility location</label><input id="f-lo" name="location" placeholder="e.g. NE Calgary"></div>
+    <div class="full"><label for="f-fq">How often do you need cleaning?</label><select id="f-fq" name="frequency"><option value="" disabled selected>Choose one</option><option>Daily</option><option>Several times a week</option><option>Weekly</option><option>Every two weeks</option><option>Monthly</option><option>One-time deep clean</option><option>Not sure yet</option></select></div>
+    <div class="full"><label for="f-no">What needs attention? <i>(optional)</i></label><textarea id="f-no" name="notes" placeholder="Areas to include, preferred cleaning times, anything not working with your current plan"></textarea>
+      <p class="hint">Please leave access codes and security details out. We'll cover site rules during the walkthrough.</p></div>
+  </div>
+  <button class="btn btn-dark" type="submit">Request my free walkthrough <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  <div class="ok">Thanks! Your request is ready to send. A PalCa team member will follow up to book your walkthrough.</div>
+  <p class="fine">Prefer to talk? Call <a href="tel:+18259642708"><b>(825) 964-2708</b></a></p>
+</form></div>
+</div></section>
+<script>
+(function(){
+  // quick form: keep hidden facility in sync with the tiles
+  var qf=document.getElementById('quick');
+  if(qf){var hid=qf.querySelector('input[name=facility]');qf.querySelectorAll('input[name=qfacility]').forEach(function(r){r.addEventListener('change',function(){hid.value=r.value;});});
+    qf.addEventListener('submit',function(){qf.querySelectorAll('input[name=qfacility]').forEach(function(r){r.disabled=true;});});}
+  // facility tabs
+  var tabs=[].slice.call(document.querySelectorAll('.ftab-btns [role=tab]'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t);});t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=tabs[(i+d+tabs.length)%tabs.length];sel(n);n.focus();}});});
+  // review slider
+  var s=document.getElementById('qslide');
+  if(s){var items=s.querySelectorAll('.q-item'),dots=s.querySelectorAll('.dots i'),k=0;
+    function show(n){k=(n+items.length)%items.length;items.forEach(function(it,j){it.hidden=j!==k;});dots.forEach(function(d,j){d.classList.toggle('on',j===k);});}
+    s.querySelectorAll('.nav button').forEach(function(b){b.addEventListener('click',function(){show(k+parseInt(b.getAttribute('data-d'),10));});});}
+})();
+</script>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="f-grid">
+    <div><a href="index.html" class="logo"><img src="images/logo.png" alt="Palca86 Cleaning Services Corp." width="542" height="178"></a>
+      <p>Your Ghostly Friendly Cleaners. Recurring commercial cleaning for offices, industrial facilities and aircraft hangars in Calgary, AB.</p>
+      <div class="soc">
+        <a href="https://www.facebook.com/palca86cs/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6 1-.6z"/></svg></a>
+        <a href="https://www.instagram.com/palca86cs" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+        <a href="https://ca.linkedin.com/company/palca86cs" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.8v1.7c.6-1 1.9-2 3.9-2 4 0 4.3 2.6 4.3 6V21h-4v-5.5c0-1.4 0-3.1-1.9-3.1s-2.1 1.5-2.1 3V21h-4z"/></svg></a>
+      </div></div>
+    <div><h5>Services</h5><ul><li><a href="commercial.html">Commercial Cleaning Calgary</a></li><li><a href="office-cleaning.html">Office Cleaning</a></li><li><a href="industrial-manufacturing-cleaning.html">Industrial & Manufacturing</a></li><li><a href="aircraft-hangar-cleaning.html">Aircraft Hangar & Aviation Facility</a></li><li><a href="deep-cleaning-floor-care.html">Deep Cleaning & Floor Care</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="how-it-works.html">How Recurring Service Works</a></li><li><a href="our-work.html">Our Work</a></li><li><a href="about.html">About PalCa &amp; Peter</a></li><li><a href="faq.html">FAQ</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+    <div><h5>Contact</h5><ul><li><a href="tel:+18259642708">(825) 964-2708</a></li><li><a href="mailto:info@palca86cs.ca">info@palca86cs.ca</a></li><li><span style="color:var(--slate)">Calgary, AB</span></li><li><a href="request-a-walkthrough.html">Request a free walkthrough</a></li></ul></div>
+  </div>
+  <div class="f-base"><span>&copy; 2027 PalCa 86 CS. All rights reserved. &middot; <a href="https://www.palca86cs.ca/english-privacy-policy">Privacy Policy</a> &middot; <a href="https://www.palca86cs.ca/services">Residential cleaning</a></span><span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a></span></div>
+</div></footer>
+<div class="mcta"><a href="request-a-walkthrough.html" class="btn btn-gold">Request a free walkthrough</a><a href="tel:+18259642708" class="btn btn-dark callb" aria-label="Call PalCa 86"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
